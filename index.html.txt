@@ -1,0 +1,35 @@
+<!DOCTYPE html> 
+<html>
+  <head>
+    <title>My Portfolio</title>
+    <link rel=stylesheet href=styles.css>
+    </head>
+  <body> 
+<header id="header"> 
+  
+  <img src="https///asff" id="header-img" /> 
+  <nav id="nav-bar">
+    
+    <a class="nav-link" href="#Product_details">Product details</a>
+    <a class="nav-link"href="#Purchase">Purchase</a>
+    <a class="nav-link" href="#Contact">Contact</a>
+     </nav>
+  <video id="video" src="https//qwer"> </video>
+<form id="form" action="https://www.freecodecamp.com/email-submit">
+
+<input id="email"  placeholder="ahadnafees@gmail.com" name=email type="email"/>
+
+<input type=submit id=submit  />
+ </form>
+  </header>
+
+ <section id="Contact"><h4> contact information</h4> </section>
+ <section id="Purchase"><h4> Purchase information</h4> 
+ </section>
+ <section
+ id="Product_details"><h4> product details and information</h4>  </section>
+
+
+
+  </body>
+   </html>
